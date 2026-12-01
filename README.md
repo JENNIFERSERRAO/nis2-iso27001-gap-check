@@ -89,5 +89,5 @@ Built with AI assistance; references checked against the primary sources on 28 N
 
 ## Author
 
-Jennifer Serrao · M.Sc. Enterprise & IT Security (Hochschule Offenburg) · ISO 27001 Lead Auditor · ISC2 CC
+Jennifer Serrao · M.Sc. Enterprise & IT Security (Hochschule Offenburg) · ISO/IEC 27001 Lead Implementer (TÜV) · ISC2 CC
 Version 1.1, November 2026
